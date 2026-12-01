@@ -63,5 +63,9 @@ Mapeamento geográfico das denúncias por UF, renda, escolaridade e tipos de doe
 *   `06_ASSETS`: Imagens e ícones utilizados no design do dashboard.
 *   `DICIONARIO_DE_DADOS.md`: Documentação técnica das colunas.
 
-## ✉️ Contato
-Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/sthefanycaf/) para discutirmos sobre análise e engenharia de dados.
+## Autora
+
+Feito por **Sthéfany Ferreira**, em transição para Engenharia de Dados.
+
+- LinkedIn: https://www.linkedin.com/in/sthefanycaf/
+- GitHub: https://github.com/SthefanyCAF
