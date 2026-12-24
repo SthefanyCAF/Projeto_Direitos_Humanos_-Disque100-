@@ -7,7 +7,7 @@ Este projeto consiste na estruturação, tratamento e visualização de uma base
 
 ## 📂 Fonte dos Dados
 Os dados utilizados nesta análise são públicos e foram extraídos do Portal Brasileiro de Dados Abertos:
-*   **Link oficial:** [https://dados.gov.br/dados/conjuntos-dados](https://dados.gov.br/dados/conjuntos-dados)
+*   **Link oficial:** [Ouvidoria Nacional de Direitos Humanos - ONDH (a partir de 2020)](https://dados.gov.br/dados/conjuntos-dados/ouvidoria-nacional-de-direitos-humanos--ondh)
 
 > **Nota:** Devido ao limite de tamanho de arquivos do GitHub (100MB), as bases de dados brutas e refinadas (pastas 01 e 02), bem como o arquivo `.pbix` do Power BI (pasta 05), não estão disponíveis integralmente neste repositório devido ao seu grande volume. O foco deste portfólio está nos scripts de engenharia, pacotes de ETL e no resultado visual demonstrado pelas capturas de tela.
 
@@ -58,7 +58,7 @@ Mapeamento geográfico das denúncias por UF, renda, escolaridade e tipos de doe
 ![Localizações](./06_ASSETS/5%20-%20Localizações.png)
 
 ## 📁 Estrutura do Repositório
-*   `03_SCRIPTS_SQL`: Queries de limpeza, conversão e comandos de manutenção.
+*   `03_SCRIPTS_SQL`: Script de criação da tabela consolidada (`CREATE TABLE`).
 *   `04_SSIS_ETL`: Pacotes de integração e automação do fluxo de dados.
 *   `06_ASSETS`: Imagens e ícones utilizados no design do dashboard.
 *   `DICIONARIO_DE_DADOS.md`: Documentação técnica das colunas.
