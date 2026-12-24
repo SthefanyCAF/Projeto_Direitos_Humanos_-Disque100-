@@ -29,6 +29,7 @@ Lidar com 16 milhões de linhas exigiu técnicas avançadas de gerenciamento e t
 *   **Performance em SQL Server:** 
     *   Implementação de compressão de dados (**ROW COMPRESSION**) reduzindo o consumo de HD em até 50%.
     *   Manutenção de Big Data: Gerenciamento de memória RAM via limpeza de cache (**Buffer Pool**) e recuperação de espaço via **SHRINKDATABASE**.
+    *   Os comandos de compressão e manutenção foram executados diretamente no SQL Server local e não estão versionados neste repositório.
        
 *   **Modelagem no Power BI:** 
     *   Criação de medidas em **DAX** para análise de tendências e indicadores de violação.
